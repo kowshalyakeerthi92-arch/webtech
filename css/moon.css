@@ -1,0 +1,59 @@
+  body{
+    background-color: black;
+    margin: 0%;
+    height: 100vh;
+    overflow: hidden;
+  }
+.moon{
+ position: absolute;
+ width: 120px;
+ height: 120px;
+ background-color:yellow ;
+top: 100px;
+left: 70%;
+border-radius: 50%;
+box-shadow: 0 0 40px orangered;
+animation-name: shadow-ani;
+animation-timing-function: ease-in-out;
+animation-duration: 3s;
+animation-direction: alternate;
+animation-iteration-count: infinite;
+
+}
+@keyframes shadow-ani {
+    from{box-shadow: 0 o 15px 9px rgb(199, 194, 186);}
+    to{box-shadow: 0 0 60px 25px rgb(233, 226, 213);}
+}
+.star{
+ position: absolute;
+ width: 4px;
+ height: 4px;
+ background-color:rgb(230, 230, 188) ;
+border-radius: 50%;
+box-shadow: 0 0 1 0.5pxpx white
+}
+#s1
+{
+ top: 110px;
+left: 110px;
+}
+#s2
+{
+ top: 110px;
+  left: 110px;
+}
+#s3
+{
+  top: 110px;
+  left: 110px;
+}
+#s4
+{
+  top: 110px;
+  left: 110px;
+}
+#s5
+{
+  top: 110px;
+  left: 110px;
+}

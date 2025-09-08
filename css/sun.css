@@ -1,0 +1,24 @@
+body{
+  background-color: rgb(115, 155, 190);
+  margin: 0%;
+  height: 100vh;
+  overflow: hidden;
+}
+.sun{
+ position: absolute;
+ width: 120px;
+ height: 120px;
+ background-color:yellow ;
+top: 100px;
+left: 70%;
+border-radius: 50%;
+box-shadow: 0 0 40px orangered;
+animation-name: shadow-ani;
+animation-timing-function: ease-in-out;
+animation-duration: 3s;
+animation-direction: alternate;
+animation-iteration-count: infinite;
+}
+@keyframes shadow-ani {
+    from{box-shadow: 0 o 15px 9px rgb(209, 158, 62);}
+    to{box-shadow: 0 0 60px 25px rgb(199, 148, 63);}
